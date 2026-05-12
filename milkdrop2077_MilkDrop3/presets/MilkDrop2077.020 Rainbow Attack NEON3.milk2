@@ -667,7 +667,7 @@ shapecode_1_border_b=1.000
 shapecode_1_border_a=0.000
 shape_1_per_frame1=ang=sin(q1*0.15);
 shape_1_per_frame2=x=sin(q1*0.5+3.14) * 0.05 + 0.6;
-shape_1_per_frame3=y=cos(q1*0.63+3.14)* 0.05 + 0.6
+shape_1_per_frame3=y=cos(q1*0.63+3.14)* 0.05 + 0.6;
 shapecode_2_enabled=1
 shapecode_2_sides=5
 shapecode_2_additive=0

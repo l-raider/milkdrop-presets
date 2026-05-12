@@ -100,7 +100,7 @@ wavecode_0_g=0.700
 wavecode_0_b=1.000
 wavecode_0_a=1.000
 wave_0_per_point1=x=cos(time)*0.1;
-wave_0_per_point2=y=sin(time)*0.1
+wave_0_per_point2=y=sin(time)*0.1;
 wavecode_1_enabled=0
 wavecode_1_samples=512
 wavecode_1_sep=0

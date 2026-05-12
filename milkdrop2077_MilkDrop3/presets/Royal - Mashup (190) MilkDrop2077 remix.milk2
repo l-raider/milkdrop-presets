@@ -143,7 +143,7 @@ wave_0_per_point41=r=1*head + 0.5*tail;
 wave_0_per_point42=g=0.8*head + 0.3*tail;
 wave_0_per_point43=b=0.5*head;
 wave_0_per_point44= 
-wave_0_per_point45=a=a*0.25
+wave_0_per_point45=a=a*0.25;
 wavecode_1_enabled=1
 wavecode_1_samples=512
 wavecode_1_sep=0
