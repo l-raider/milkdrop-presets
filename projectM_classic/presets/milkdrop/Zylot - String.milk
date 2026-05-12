@@ -271,5 +271,5 @@ shapecode_3_border_b=1.000000
 shapecode_3_border_a=0.100000
 per_frame_1=warp = 0;
 per_frame_2=decay = .92;
-per_pixel_1=dy = if(above(y,.9),.0
-per_pixel_2=1,0);
+per_pixel_1=dy = if(above(y,.9),.01,0);
+per_pixel_2=
