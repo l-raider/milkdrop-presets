@@ -455,7 +455,7 @@ per_frame_113=//forward comp. of Rotation
 per_frame_114=
 per_frame_115=q3 = reg20;
 per_frame_116=q9 = reg22;
-per_frame_117=q17 = reg24
+per_frame_117=q17 = reg24;
 per_frame_118=q19 = 1*dist_;
 per_frame_119=q29 = reg26;
 per_frame_120=q32 = reg28;
