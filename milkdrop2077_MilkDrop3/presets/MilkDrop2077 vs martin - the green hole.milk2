@@ -778,7 +778,7 @@ wavecode_0_b=0.980
 wavecode_0_a=1.000
 wave_0_per_point1=x=rand(100)*0.01;
 wave_0_per_point2=y=rand(100)*0.01;
-wave_0_per_point3=r=1;g=0.9;b=1.0
+wave_0_per_point3=r=1;g=0.9;b=1.0;
 wavecode_1_enabled=1
 wavecode_1_samples=42
 wavecode_1_sep=0
@@ -795,7 +795,7 @@ wavecode_1_a=1.000
 wave_1_per_frame1=wave_x=1;
 wave_1_per_point1=x=rand(1000)*0.001;
 wave_1_per_point2=y=rand(1000)*0.001;
-wave_1_per_point3=r=0.9;g=1;b=1
+wave_1_per_point3=r=0.9;g=1;b=1;
 shapecode_0_enabled=1
 shapecode_0_sides=5
 shapecode_0_additive=0
@@ -830,7 +830,7 @@ shape_0_per_frame7=
 shape_0_per_frame8=x=rand(100)*0.01*0.5 + 0.25;
 shape_0_per_frame9=y=rand(100)*0.01*0.5 + 0.25;
 shape_0_per_frame10=rad=rand(100)*0.01*0.4+0.1;
-shape_0_per_frame11=ang=rad
+shape_0_per_frame11=ang=rad;
 per_frame_1=chng=sin(time*.5);
 per_frame_2=cthr=0.9999;
 per_frame_3=mq21=if(above(chng,cthr),rand(3),mq21);

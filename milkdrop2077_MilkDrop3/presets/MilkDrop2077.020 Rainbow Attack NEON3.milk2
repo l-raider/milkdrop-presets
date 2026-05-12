@@ -1023,7 +1023,7 @@ per_frame_init_3=stp=0;stq=0;
 per_frame_init_4=rtp=0;rtq=0;
 per_frame_init_5=wvr=0;
 per_frame_init_6=decay=0;
-per_frame_init_7=dcsp=0
+per_frame_init_7=dcsp=0;
 per_frame_init_8=
 per_frame_1=decay=1;
 per_frame_2=zoom=0.95+.075*max(treb_att,bass_att);
