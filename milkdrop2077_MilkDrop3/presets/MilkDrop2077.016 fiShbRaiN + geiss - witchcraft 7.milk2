@@ -209,7 +209,11 @@ shape_1_per_frame7=
 shape_1_per_frame8=x=int(rand(100))*0.01*0.5 + 0.25;
 shape_1_per_frame9=y=int(rand(100))*0.01*0.5 + 0.25;
 shape_1_per_frame10=rad=int(rand(100))*0.01*0.4+0.1;
-shape_1_per_frame11=ang=rad
+shape_1_per_frame11=ang=rad;
+shape_1_per_frame12=
+shape_1_per_frame13=
+shape_1_per_frame14=
+shape_1_per_frame15=
 shapecode_2_enabled=0
 shapecode_2_sides=24
 shapecode_2_additive=0
