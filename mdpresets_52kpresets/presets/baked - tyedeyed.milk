@@ -160,7 +160,7 @@ shapecode_0_border_r=1.000000
 shapecode_0_border_g=1.000000
 shapecode_0_border_b=1.000000
 shapecode_0_border_a=0.100000
-shape_0_init1=pi
+shape_0_init1=pi;
 shape_0_init2=pi*time/2+rot%(time+rad)
 shape_0_per_frame1=r = 0.3 * bass*time+rad-rot;
 shape_0_per_frame2=b = .9420 + time - rad + bass_thresh /0.420;
