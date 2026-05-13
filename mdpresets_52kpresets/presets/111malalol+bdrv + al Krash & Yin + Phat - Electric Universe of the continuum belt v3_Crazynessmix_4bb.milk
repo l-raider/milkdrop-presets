@@ -465,8 +465,8 @@ per_frame_3=interval=if(equal(interval,0),40,interval);
 per_frame_4=lastbeat=if(equal(lastbeat,0),frame-FPS,lastbeat);
 per_frame_5=dbass=(bass-pbass)/FPS;
 per_frame_6=beat=above(dbass,.6*maxdbass)*above(frame-lastbeat,FPS/3);
-per_frame_7=sure=if(beat*below(abs(frame-(interval+lastbeat)),FPS/5),
-per_frame_8=min(.095+sure,1),beat*(sure-.095)+(1-beat)*sure*.9996);
+per_frame_7=sure=if(beat*below(abs(frame-(interval+lastbeat)),FPS/5),min(.095+sure,1),beat*(sure-.095)+(1-beat)*sure*.9996);
+per_frame_8=
 per_frame_9=sure=max(.5,sure);
 per_frame_10=cheat=if(above(frame,lastbeat+interval+ int(FPS/10))*above(sure,.91),1,cheat);
 per_frame_11=beat=if(cheat,1,beat);
