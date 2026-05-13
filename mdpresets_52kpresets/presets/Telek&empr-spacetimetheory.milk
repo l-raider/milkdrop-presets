@@ -61,7 +61,7 @@ mv_r=0.575880
 mv_g=0.331423
 mv_b=0.771032
 mv_a=0.520992
-per_frame_1=;
+per_frame_1=
 per_frame_2=zoom=zoom+.20*sin(treb-bass);
 per_frame_3=mv_a=mv_a*sin(treb);
 per_frame_4=mv_X=mv_X+5*sin(mid);

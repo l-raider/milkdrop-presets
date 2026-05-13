@@ -83,7 +83,7 @@ per_frame_19=bass_x = max(bass_x*.7+max(bass_att-.9,0)*.3,0);
 per_frame_20=wave_vx = ((frame%3-1)*bass_x* above(vnum,vtarget-vnum_increment*.5) +1)*wave_x;
 per_frame_21=wave_x = wave_x * wave_y;
 per_frame_22=decay = decay * vnum;
-per_frame_23=ob_a = ;
+per_frame_23=
 per_frame_24=decay = 40.06985426*cos(43.56092215*sin(decay + vnum_increment));
 per_frame_25=decay = -18.76627803*cos(decay + q2);
 per_frame_26=wave_x = if(above(wave_x * monitor , bass_att - q4) , vang - monitor , frame - q4);

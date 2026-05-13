@@ -358,7 +358,7 @@ shape_3_per_frame12=x=mx;
 shape_3_per_frame13=y=my;
 shape_3_per_frame14=
 shape_3_per_frame15=a=(above(bass+mid+treb,.2));
-per_frame_1=;
+per_frame_1=
 per_frame_2=zoom=zoom+.20*sin(treb-bass);
 per_frame_3=mv_a=mv_a*sin(treb);
 per_frame_4=mv_X=mv_X+5*sin(mid);

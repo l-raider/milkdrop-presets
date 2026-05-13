@@ -82,7 +82,7 @@ per_frame_18=ob_a = ob_a*(1-bass_x);
 per_frame_19=bass_x = max(bass_x*.7+max(bass_att-.9,0)*.3,0);
 per_frame_20=wave_vx = ((frame%3-1)*bass_x* above(vnum,vtarget-vnum_increment*.5) +1)*wave_x;
 per_frame_21=wave_y = -78.69061977*cos(wave_y * vnum_increment);
-per_frame_22=wave_x = ;
+per_frame_22=wave_x = wave_x - vnum_increment;
 per_frame_23=wave_r = if(equal(wave_r + q4 , bass_att * wave_vy) , q4 - q1 , frame * bass_x);
 per_frame_24=vnum_increment = 6.4057827*cos(vnum_increment - vang);
 per_pixel_1=rot = below(q3, q4-q2*.5)*q2*.8*(1-0*(rad));
