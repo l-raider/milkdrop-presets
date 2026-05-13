@@ -60,7 +60,7 @@ per_frame_3=dy = dy - .001;
 per_frame_4=wave_r = wave_r + .25*sin(time*.666);
 per_frame_5=wave_g = wave_g + .25*sin(time*.777);
 per_frame_6=wave_b = wave_b + .25*sin(time*.888);
-per_frame_7=zoom=zoom+.2*sin(mid_att*3));
+per_frame_7=zoom=zoom+.2*sin(mid_att*3);
 per_pixel_1=snuh = .05*sin((pow(rad*2-1,2))*5);
 per_pixel_2=zoom =zoom+.01*acos(y*2-1)*sin(time*2.13);
 per_pixel_3=dy = if(below(sin(mid*3),0),snuh,snuh*.5);

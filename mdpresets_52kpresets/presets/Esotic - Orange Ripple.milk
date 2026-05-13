@@ -205,13 +205,13 @@ shapecode_3_border_r=1.000000
 shapecode_3_border_g=1.000000
 shapecode_3_border_b=1.000000
 shapecode_3_border_a=0.100000
-per_frame_1=q1 = 0.18815581*tan(if(above(treb_effect - abs , warp * warp) , treb_effect - abs , net_effect * bass));
+per_frame_1=q1 = 0.18815581*tan(if(above(treb_effect - absv , warp * warp) , treb_effect - absv , net_effect * bass));
 per_frame_2=bass_thresh = 0.03496814*tan(bass - mid);
 per_frame_3=x_wave_x = 0.17326203*tan(0.4784865*pow(treb_effect + bass_thresh , mid - net_effect));
-per_frame_4=x_wave_x = 0.29957024*tan(if(equal(x_wave_x * treb_effect , bass_att * net_effect) , 0.50277096*pow(bass_att * treb , bass_thresh - abs) , x_wave_x * net_effect));
+per_frame_4=x_wave_x = 0.29957024*tan(if(equal(x_wave_x * treb_effect , bass_att * net_effect) , 0.50277096*pow(bass_att * treb , bass_thresh - absv) , x_wave_x * net_effect));
 per_frame_5=wave_r = 0.0430707*pow(0.4075249*sin(time * shift) , warp - bass_att);
 per_frame_6=wave_b = 0.05274518*sin(warp * shift);
-per_frame_7=q2 = if(equal(net_effect * abs , warp - mid) , if(equal(bass_thresh - bass , rot + rot_residual) , if(below(treb_effect * x_wave_x , rot * net_effect) , x_wave_x - bass_att , bass * treb) , mid * treb_effect) , net_effect * bass_thresh);
+per_frame_7=q2 = if(equal(net_effect * absv , warp - mid) , if(equal(bass_thresh - bass , rot + rot_residual) , if(below(treb_effect * x_wave_x , rot * net_effect) , x_wave_x - bass_att , bass * treb) , mid * treb_effect) , net_effect * bass_thresh);
 per_frame_8=wave_b = if(equal(wave_b * treb_effect , time + x_wave_x) , if(above(time * bass_att , bass_att - treb) , treb_effect + bass , bass * rot) , treb * time);
 per_frame_9=x_wave_x = 0.28313112*tan(x_wave_x - time);
 per_frame_10=q1 = 0.31633537*tan(q1 * treb);
