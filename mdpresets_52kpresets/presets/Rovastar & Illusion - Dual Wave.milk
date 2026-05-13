@@ -53,8 +53,8 @@ per_frame_6=wave_b = wave_b + 0.3*( 0.60*sin(0.814*progress) + 0.40*sin(1.011*pr
 per_frame_7=wave_r = wave_r + 0.1*( 0.40*sin(0.980*time) + 0.40*sin(1.047*time) );
 per_frame_8=wave_g = wave_g + 0.2*( 0.30*sin(0.37*cx/time));
 per_frame_9=wave_b = wave_b + 0.3*( 0.30*sin(0.37*cy/time));
-per_frame_10 = rot = 0.01 * (bass+mid);
-per_frame_11 = wave_y = wave_y + 0.1*sin(time);
-per_frame_12 = wave_x = wave_x + 0.1*sin(time);
-per_frame_13 = zoom_exp = abs ((zoom_exp/time) - 0.5);
+per_frame_10=rot = 0.01 * (bass+mid);
+per_frame_11=wave_y = wave_y + 0.1*sin(time);
+per_frame_12=wave_x = wave_x + 0.1*sin(time);
+per_frame_13=zoom_exp = abs ((zoom_exp/time) - 0.5);
 fRating=3.000000

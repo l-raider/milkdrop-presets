@@ -45,9 +45,9 @@ wave_x=0.500000
 wave_y=0.500000
 zoom = zoom + 0.1*sin(time);
 per_frame_1=wave_r = wave_r + 0.3*( 0.60*sin(0.980*time) + 0.40*sin(1.047*time) );
-per_frame_2 = wave_y = wave_y + 0.1*sin(time);
-per_frame_3 = wave_x = wave_x + 0.1*sin(time);
-per_frame_4 = zoom_exp = abs ((zoom_exp/time) - 0.5);
+per_frame_2=wave_y = wave_y + 0.1*sin(time);
+per_frame_3=wave_x = wave_x + 0.1*sin(time);
+per_frame_4=zoom_exp = abs ((zoom_exp/time) - 0.5);
 per_pixel_1=dx= 0.01 * sin (time);
 per_pixel_2=rot=0.02 * bass * sin (time * 4);
 fRating=5.000000
