@@ -209,7 +209,7 @@ shape_0_per_frame4=
 shape_0_per_frame5=//// trefoil knot
 shape_0_per_frame6=
 shape_0_per_frame7=
-shape_0_per_frame8=u=.-3.14+6.28*sample;
+shape_0_per_frame8=u=-3.14+6.28*sample;
 shape_0_per_frame9=v=-100+200*sample;
 shape_0_per_frame10=
 shape_0_per_frame11=theta = sample;

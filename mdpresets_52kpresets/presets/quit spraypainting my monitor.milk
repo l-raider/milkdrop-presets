@@ -199,7 +199,7 @@ shape_1_per_frame8=
 shape_1_per_frame9=rad=(ba+tr+mi)*.333+.5;
 shape_1_per_frame10=ss=ss+mi*.5;
 shape_1_per_frame11=ss=if(above(8,ss),if(below(3,ss),ss,8),3);
-shape_1_per_frame12=\\sides=ss;
+shape_1_per_frame12=sides=ss;
 shape_1_per_frame13=aa=aa+.01*(bass+bass_att+treb+treb_att-3.5);
 shape_1_per_frame14=ang=aa;
 shape_1_per_frame15=
