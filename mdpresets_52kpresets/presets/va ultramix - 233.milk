@@ -405,4 +405,4 @@ per_pixel_72=zoom= zoom - above(rad-0.08,0)*0.05*rad*.9;
 per_pixel_73=dx = above(rad-(2-bass_att)*.2,0)*0.015*(mx/if(above(rad,0),rad,.1));
 per_pixel_74=dy = above(rad-(2-bass_att)*.2,0)*0.015*(my/if(above(rad,0),rad,.1));
 per_pixel_75=zoom = zoom + if(above(sin(ang*6+1.6),0.4), if(below(sin(ang*6),1), +0.04, 0), 0);
-per_pixel_76=fifth
+per_pixel_76=fifth;

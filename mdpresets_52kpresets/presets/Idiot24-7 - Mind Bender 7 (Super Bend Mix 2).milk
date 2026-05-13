@@ -82,5 +82,5 @@ per_pixel_9=*x*sin(time*.43)*y*sin(time*.23);
 per_pixel_10=dx=rot*sin(time)*Y*sin(time*.12)*x*sin(time*-.53)*sin(time*.43)*ang*sin(time*.12)
 per_pixel_11=*rad*sin(time*.54)*sin(time*.43);
 per_pixel_12=dy=-rot*sin(time)*x*Sin(time*.53)*y*sin(time*-.12)*sin(time*.23)*ang*sin(time*.43)
-per_pixel_13=*rad*sin(time*.
-per_pixel_14=43)*sin(time*.43);;
+per_pixel_13=*rad*sin(time*.43)
+per_pixel_14=*sin(time*.43);;
