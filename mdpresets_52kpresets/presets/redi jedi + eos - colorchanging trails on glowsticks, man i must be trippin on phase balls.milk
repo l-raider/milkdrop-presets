@@ -953,10 +953,10 @@ per_frame_4=a2=150;
 per_frame_5=a3=250;
 per_frame_6=a4=350;
 per_frame_7=
-per_frame_8=mb=sound(a1,a1+space)/space;
-per_frame_9=mmb=sound(a2,a2+space)/space;
-per_frame_10=mmt=sound(a3,a3+space)/space;
-per_frame_11=mt=sound(a4,a4+space)/space;
+per_frame_8=mb=bass;
+per_frame_9=mmb=bass;
+per_frame_10=mmt=treb;
+per_frame_11=mt=treb;
 per_frame_12=
 per_frame_13=db=((mb+mmb)-lbass)*fps;
 per_frame_14=dt=((mt+mmt)-ltreb)*fps;

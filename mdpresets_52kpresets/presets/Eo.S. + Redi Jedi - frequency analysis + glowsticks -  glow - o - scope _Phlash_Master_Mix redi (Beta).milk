@@ -646,10 +646,10 @@ per_frame_17=d1=325;
 per_frame_18=d2=375;
 per_frame_19=
 per_frame_20=
-per_frame_21=mb=sound(a1,a2)*1/(a2-a1)*1;
-per_frame_22=mmb=sound(b1,b2)*1/(b2-b1)*1;
-per_frame_23=mmt=sound(c1,c2)*1/(c2-c1)*1;
-per_frame_24=mt=sound(d1,d2)*1/(d2-d1)*1;
+per_frame_21=mb=bass;
+per_frame_22=mmb=bass;
+per_frame_23=mmt=treb;
+per_frame_24=mt=treb;
 per_frame_25=
 per_frame_26=
 per_frame_27=//db=((w1+w2)-lbass)*fps;
