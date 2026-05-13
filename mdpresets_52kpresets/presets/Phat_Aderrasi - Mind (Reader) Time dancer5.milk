@@ -235,7 +235,7 @@ per_pixel_4=dx_r = equal(thresh,2)*0.015*sin(5*tmm)+(1-equal(thresh,2))*dx_r;
 per_pixel_5=dy_r = equal(thresh,2)*0.015*sin(6*tmm)+(1-equal(thresh,2))*dy_r;
 per_pixel_6=
 per_pixel_7=m1 = atan(.5*tmm);
-per_pixel_8=m2 = oos(.5*tmm);
+per_pixel_8=m2 = cos(2.75*tmm);
 per_pixel_9=
 per_pixel_10=rot = rot*rad*2;
 per_pixel_11=zoom = zoom - 0.005;

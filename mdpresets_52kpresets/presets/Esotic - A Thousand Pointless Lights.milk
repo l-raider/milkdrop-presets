@@ -217,4 +217,4 @@ per_frame_9=peakbass_att = max(if(beat,bass_att,peakbass_att),1.1*meanbass_att);
 per_frame_10=wave_g = bnot(beatrate * beat);
 per_frame_11=zoomexp = -0.0531552*rand(equal(beatrate + beatrate , beat - beatrate));
 per_pixel_1=rot=if(above(bnot(1*bass),bnot(1*treb)),rot*sin(rad*sin(time)),-rot*sin(rad*cos(time)));
-per_pixel_2=sy = 0.07147704*sin(mid, treb * beatrate);
+per_pixel_2=sy = 0.07147704*sin(mid * treb * beatrate);
