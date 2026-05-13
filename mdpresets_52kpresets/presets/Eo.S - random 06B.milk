@@ -224,7 +224,7 @@ per_frame_init_3=stp=0;stq=0;
 per_frame_init_4=rtp=0;rtq=0;
 per_frame_init_5=wvr=0;
 per_frame_init_6=decay=0;
-per_frame_init_7=dcsp=0
+per_frame_init_7=dcsp=0;
 per_frame_init_8=q1=0;q2=0;q3=0
 per_frame_1=decay=0.99;
 per_frame_2=zoom=1.000;
