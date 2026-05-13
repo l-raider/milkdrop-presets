@@ -475,7 +475,7 @@ per_frame_init_11=
 per_frame_init_12=avgbbeatrate=.5;
 per_frame_init_13=beatb=0;
 per_frame_init_14=beatb2=0;
-per_frame_init_15=beat
+per_frame_init_15=beat;
 per_frame_init_16=rawbeatb=0;
 per_frame_init_17=lbbtime=time;
 per_frame_init_18=avgdb=.01;
