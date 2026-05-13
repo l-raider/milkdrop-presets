@@ -66,6 +66,6 @@ per_frame_5=cx = cx + 0.110*( 0.60*sin(0.374*time) + 0.40*sin(0.294*time) );
 per_frame_6=cy = cy + 0.110*( 0.60*sin(0.393*time) + 0.40*sin(0.223*time) );
 per_frame_7=zoom=zoom+0.05+0.05*sin(time*0.133);
 per_frame_8=decay=decay-0.01*(frame%2);
-per_frame_9=cx=2*tan(tan)
+per_frame_9=cx=2*tan(cx)
 per_pixel_1=zoom=(zoom-1)*rad+1;
 per_pixel_2=rot=2*tan(zoom);
