@@ -88,8 +88,8 @@ per_frame_24=ib_a=if(above(mid*V1,v1*v2),ib_a,0);
 per_frame_25=ob_size=ob_size+.03*sin(v1*(Time));
 per_frame_26=dy=dy*sin(above(time*mid,time*bass+treb));
 per_frame_27=dx=dx*sin(above(time*bass,treb*time));
-per_frame_28=wave_mode=if(above(bass+treb,bass_Att+treb_Att),wave_mode+7*sin(time)*sin(above(Bass,bass_Att)),wave
-per_frame_29=_mode+7*sin(time)*sin(above(treb,treb_Att)));
+per_frame_28=wave_mode=if(above(bass+treb,bass_Att+treb_Att),wave_mode+7*sin(time)*sin(above(Bass,bass_Att)),wave_mode+7*sin(time)*sin(above(treb,treb_Att)));
+per_frame_29=
 per_frame_30=wave_a=if(Above(v1*bass,v2*Bass),wave_a,0);;
 per_frame_31=mv_a=.7*sin(above(v1+1,v21))*sin(bass*time);
 per_frame_32=mv_r=above(v1,v2)*Sin(time);

@@ -555,7 +555,7 @@ per_frame_24=q4 = bt*.25;
 per_frame_25=q5 = slide*.6*6;
 per_frame_26=decay=0.95;
 per_frame_27=
-per_frame_28=monitor=q3
+per_frame_28=monitor=q3;
 per_frame_29=
 per_frame_30=
 per_frame_31=chng=sin(time*.5);

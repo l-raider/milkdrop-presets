@@ -63,8 +63,8 @@ per_frame_6=wave_g = wave_g + 0.35*(0.6*sin(0.671*time) + 0.4*sin(1.164*time))*(
 per_frame_7=wave_b = wave_b + 0.35*(0.6*sin(1.423*time) + 0.4*sin(0.687*time))*(4/state); 
 per_frame_8=bass_effect = if(above(bass_att,1.4),pow(1.1,bass_att),1); 
 per_frame_9=treb_effect = if(above(treb_att,1.4),pow(0.97,treb_att),1); 
-per_frame_10=net_effect = if(above(state,2),treb_effect,0)+if(above(state,1),bass_effect,0)*if(equal(bass_
-effect,4),.5,1); 
+per_frame_10=net_effect = if(above(state,2),treb_effect,0)+if(above(state,1),bass_effect,0)*if(equal(bass_effect,4),.5,1);
+
 per_frame_11=net_effect = if(equal(net_effect,0),1,net_effect); 
 per_frame_12=zoom = net_effect; 
 per_frame_13=ib_a = bass_att*.1*state; 

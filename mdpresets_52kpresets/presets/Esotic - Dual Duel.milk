@@ -205,7 +205,7 @@ shapecode_3_border_r=1.000000
 shapecode_3_border_g=1.000000
 shapecode_3_border_b=1.000000
 shapecode_3_border_a=0.100000
-per_frame_1=wave_mystery = wave_y * ob_r
+per_frame_1=wave_mystery = wave_y * ob_r;
 per_frame_2=wave_mystery = int(int(mv_l * mv_b))
 per_pixel_1=y = Zoom * Zoom
 per_pixel_2=y = abs(rot + ib_a)

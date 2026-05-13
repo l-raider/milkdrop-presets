@@ -382,7 +382,7 @@ per_frame_62=xpos=sin(musictime*0.6)*0.01;
 per_frame_63=ypos=sin(musictime*0.4)*0.01;
 per_frame_64=q4=xpos;
 per_frame_65=q5=ypos;
-per_frame_66=q6=basstime
+per_frame_66=q6=basstime;
 per_frame_67=q30=bass+treb+mid;
 per_pixel_1=rot=0;
 warp_1=`shader_body

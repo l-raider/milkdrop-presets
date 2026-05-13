@@ -497,15 +497,15 @@ per_frame_49=// ------------------ Indecision Code ----------------------
 per_frame_50=// xpos and ypos are calculated as springs being acted on by a variable force, comprised of vol and bass_att or treb_att.
 per_frame_51=vol = 0.167*(bass+mid);
 per_frame_52=xamptarg = if(equal(frame%15,0),min(0.5*vol*bass_att,0.5),xamptarg);
-per_frame_53=xamp = xamp + 0.5*((2*x-1)amptarg-xamp);
-per_frame_54=xdir = if(above(abs((2*x-1)pos),xamp),-sign((2*x-1)pos),if(below(abs((2*x-1)speed),0.1),2*above((2*x-1)pos,0)-1,xdir));
-per_frame_55=xspeed = xspeed + xdir*(sin(rad*12.2))amp - xpos - xspeed*0.1*below(abs((2*x-1)pos),xamp);
-per_frame_56=xpos = xpos + 0.001*(sin(rad*12.2))speed;
+per_frame_53=xamp = xamp + 0.5*((2*x-1)*xamptarg-xamp);
+per_frame_54=xdir = if(above(abs((2*x-1)*xpos),xamp),-sign((2*x-1)*xpos),if(below(abs((2*x-1)*xspeed),0.1),2*above((2*x-1)*xpos,0)-1,xdir));
+per_frame_55=xspeed = xspeed + xdir*(sin(rad*12.2))*xamp - xpos - xspeed*0.1*below(abs((2*x-1)*xpos),xamp);
+per_frame_56=xpos = xpos + 0.001*(sin(rad*12.2))*xspeed;
 per_frame_57=yamptarg = if(equal(frame%15,0),min(0.3*vol*treb_att,0.5),yamptarg);
-per_frame_58=yamp = yamp + 0.5*((2*y-1)amptarg-yamp);
-per_frame_59=ydir = if(above(abs((2*y-1)pos),yamp),-sign((2*y-1)pos),if(below(abs((2*y-1)speed),0.1),2*above((2*y-1)pos,0)-1,ydir));
-per_frame_60=yspeed = yspeed + ydir*(2*y-1)amp - ypos - yspeed*0.1*below(abs((2*y-1)pos),yamp);
-per_frame_61=ypos = ypos + 0.001*(2*y-1)speed;
+per_frame_58=yamp = yamp + 0.5*((2*y-1)*yamptarg-yamp);
+per_frame_59=ydir = if(above(abs((2*y-1)*ypos),yamp),-sign((2*y-1)*ypos),if(below(abs((2*y-1)*yspeed),0.1),2*above((2*y-1)*ypos,0)-1,ydir));
+per_frame_60=yspeed = yspeed + ydir*(2*y-1)*yamp - ypos - yspeed*0.1*below(abs((2*y-1)*ypos),yamp);
+per_frame_61=ypos = ypos + 0.001*(2*y-1)*yspeed;
 per_frame_62=// ---------------------------------------------------------
 per_frame_63=
 per_frame_64=q1 = xpos;

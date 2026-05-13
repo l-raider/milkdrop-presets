@@ -257,7 +257,7 @@ per_frame_34=
 per_frame_35=xpos=cos(musictime*0.6)*0.6;
 per_frame_36=ypos=sin(musictime*0.4)*0.6;
 per_frame_37=q4=xpos;
-per_frame_38=q5=ypos
+per_frame_38=q5=ypos;
 per_frame_39=
 per_frame_40=
 per_pixel_1=//flip= (-2 * above(sin(time),-0.9) )+1;

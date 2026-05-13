@@ -74,8 +74,8 @@ per_frame_17=effect_5=1+10*treb_flop*mid_flop*above(q5,0);
 per_frame_18=effect_6=1+12*mid_flop*above(q4,0); 
 per_frame_19=effect_7=1+16*treb_flop*mid_flop*above(q3,0); 
 per_frame_20=effect_8=1+18*abs(bass_flop-1); 
-per_frame_21=state=effect_1*effect_2*effect_3*effect_4*effect_5*effect_6*effect_
-7*effect_8; 
+per_frame_21=state=effect_1*effect_2*effect_3*effect_4*effect_5*effect_6*effect_7*effect_8;
+
 per_frame_22=q1=state; 
 per_frame_23=wave_r=wave_r+if(bnot(q1%2),.5*q2,if(bnot(q1%11),.5*q3,.5*q4)); 
 per_frame_24=wave_g=wave_g+if(bnot(q1%3),.5*q5,if(bnot(q1%13),.5*q2,0)); 

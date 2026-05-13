@@ -482,7 +482,7 @@ per_frame_94=
 per_frame_95=
 per_frame_96=q6 = frame%2;
 per_frame_97=
-per_frame_98=monitor=next
+per_frame_98=monitor=next;
 per_frame_99=chng=sin(time*.5);
 per_frame_100=cthr=.9999;
 per_frame_101=mq21=if(above(chng,cthr),rand(3),mq21);

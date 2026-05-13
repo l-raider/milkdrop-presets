@@ -383,7 +383,7 @@ per_frame_82=
 per_frame_83=//dx = sin(time/4)*0.15;
 per_frame_84=cx = 0.5 + dx ;
 per_frame_85=
-per_frame_86=gamma = 1 + beatdrop*beatdrop
+per_frame_86=gamma = 1 + beatdrop*beatdrop;
 per_frame_87=
 per_frame_88=q30=bass+treb+mid;
 warp_1=`shader_body

@@ -266,7 +266,7 @@ per_frame_9=qb=q2;
 per_frame_10=qc=q3;
 per_frame_11=flux=sin(time/2);
 per_frame_12=q4=flux * 0.5 + 0.5;
-per_frame_13=q5=flux
+per_frame_13=q5=flux;
 per_frame_14=
 per_frame_15=r = treb_att;
 per_pixel_1=wave_a = (treb_att + mid_att);

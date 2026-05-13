@@ -319,7 +319,7 @@ per_frame_37=xpos=sin(musictime*0.6)*0.01;
 per_frame_38=ypos=sin(musictime*0.4)*0.01;
 per_frame_39=q4=xpos;
 per_frame_40=q5=ypos;
-per_frame_41=q6=basstime
+per_frame_41=q6=basstime;
 per_frame_42=chng=sin(time*.5);
 per_frame_43=cthr=.9999;
 per_frame_44=mq21=if(above(chng,cthr),rand(3),mq21);
