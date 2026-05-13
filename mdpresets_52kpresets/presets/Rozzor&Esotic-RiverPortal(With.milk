@@ -75,7 +75,7 @@ wavecode_0_g=1.000000
 wavecode_0_b=0.000000
 wavecode_0_a=1.000000
 wave_0_init1=t3 = a
-wave_0_per_frame1=spin =
+wave_0_per_frame1=spin = spin + .01;
 wave_0_per_point1=y = 0.95;
 wave_0_per_point2=x = sample;
 wave_0_per_point3=//t1 = int(rand(2));

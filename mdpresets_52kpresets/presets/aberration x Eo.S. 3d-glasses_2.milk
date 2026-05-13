@@ -158,8 +158,10 @@ wavecode_1_r=0.400000
 wavecode_1_g=0.500000
 wavecode_1_b=0.600000
 wavecode_1_a=0.300000
-wave_1_per_frame1=tm=tm+
-wave_1_per_point1=master
+wave_1_per_frame1=tm=time*masterspeed*0.1;
+wave_1_per_point1=masterspeed=30;
+wave_1_per_point2=
+wave_1_per_point3=tm=time*masterspeed*0.1;
 wavecode_2_enabled=0
 wavecode_2_samples=512
 wavecode_2_sep=0
@@ -173,8 +175,9 @@ wavecode_2_r=0.500000
 wavecode_2_g=0.000000
 wavecode_2_b=0.500000
 wavecode_2_a=0.800000
-wave_2_per_frame1=tm=tm+
-wave_2_per_point1=master
+wave_2_per_frame1=tm=time*masterspeed*0.1;
+wave_2_per_point1=masterspeed=604*q1;
+wave_2_per_point2=masterspeed=3;
 wavecode_3_enabled=0
 wavecode_3_samples=128
 wavecode_3_sep=128
@@ -188,8 +191,8 @@ wavecode_3_r=0.600000
 wavecode_3_g=0.100000
 wavecode_3_b=1.000000
 wavecode_3_a=0.500000
-wave_3_per_frame1=tm=tm+
-wave_3_per_point1=master
+wave_3_per_frame1=tm=time*masterspeed*0.1;
+wave_3_per_point1=masterspeed=604*q1;
 shapecode_0_enabled=0
 shapecode_0_sides=54
 shapecode_0_additive=1

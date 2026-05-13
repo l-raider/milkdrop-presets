@@ -395,7 +395,16 @@ wavecode_3_r=1.000000
 wavecode_3_g=1.000000
 wavecode_3_b=1.000000
 wavecode_3_a=1.000000
-wave_3_per_frame1=t1=sin
+wave_3_per_frame1=t1=sin(time)*0.5+0.5;
+wave_3_per_frame2=t2=sin(time+2.1)*0.5+0.5;
+wave_3_per_frame3=t3=sin(time+4.2)*0.5+0.5;
+wave_3_per_frame4=
+wave_3_per_frame5=t4=sin(time+1.1)*0.5+0.5;
+wave_3_per_frame6=t5=sin(time+3.1)*0.5+0.5;
+wave_3_per_frame7=t6=sin(time+5.2)*0.5+0.5;
+wave_3_per_frame8=
+wave_3_per_frame9=
+wave_3_per_frame10=t8= int( sin(time*2)*2 + 3);
 wave_3_per_point1=x = .5 + (bass*.2)*sin(sample*2*(time*10));
 wave_3_per_point2=y = .5 + (bass*.2)*cos(sample*2*(time*10));
 wave_3_per_point3=r = 1 + .5*sin(sample*2+(time*10));
