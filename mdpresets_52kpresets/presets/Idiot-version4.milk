@@ -96,8 +96,8 @@ per_frame_32=ib_r=red2*sin(time*.52);
 per_frame_33=ib_G=green2*sin(time*.12);
 per_frame_34=ib_ib=blue2*sin(time*.43);
 per_pixel_1=
-per_pixel_2=ang2=sin(pow(x,y))-sin(above(x*ang+2-rad*x*y*rad*Ang*pow(x*amg-y,y*ang-x)*sin(ang),y*ang+2-rad*s
-per_pixel_3=in(rad)))*rad&x+y+rad;
+per_pixel_2=ang2=sin(pow(x,y))-sin(above(x*ang+2-rad*x*y*rad*Ang*pow(x*amg-y,y*ang-x)*sin(ang),y*ang+2-rad*sin(rad)))*rad&x+y+rad;
+per_pixel_3=
 per_pixel_4=cx=cx+.100*sin(above(q1,q3))-.100*sin(Above(Q5,q2));
 per_pixel_5=cy=cy-.100*Sin(above(q2,q1))+.100*sin(above(q4,q5));
 per_pixel_6=dx=dx-.020*sin(abs(q4));

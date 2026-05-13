@@ -340,7 +340,7 @@ per_pixel_38=backside=min(backside,1);
 per_pixel_39=dx=dx*backside;
 per_pixel_40=dy=dy*backside;
 per_pixel_41=warp=warp*backside;
-per_pixel_42=zoom=1 + 8.291 * pow(min(backside*0.2,1) , 2 )
+per_pixel_42=zoom=1 + 8.291 * pow(min(backside*0.2,1) , 2 );
 per_pixel_43=
 per_pixel_44=
 per_pixel_45=//cen_x = cos(time)*.2+.3;

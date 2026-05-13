@@ -264,7 +264,7 @@ per_pixel_3=cx=0.5+q4;
 per_pixel_4=cy=0.5-q5;
 per_pixel_5=zm =-5.5*log(sqrt(2)-rd) -0.24;
 per_pixel_6=zm = max(abs(zm),.99) * sign(zm);
-per_pixel_7=sx=zm;sy=zm
+per_pixel_7=sx=zm;sy=zm;
 per_pixel_8=//adjust x,y values based on musictime
 per_pixel_9=nx=(x-0.5-q4)*2;
 per_pixel_10=ny=(y-0.5+q5)*1.5;

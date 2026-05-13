@@ -73,7 +73,7 @@ per_frame_9=mv_b=treb;
 per_pixel_1=iv1=rad*sin(Ang);
 per_pixel_2=zoom=zoom+.10*Sin(ang*(if(above(x,y),ang,rad)))*2*sin(ang*.20*time*.20);
 per_pixel_3=zoom=zoom+.10;
-per_pixel_4=zoom=if(Below(x,-iv1),-zoom,-zoom)-.20*sin(bass);d
+per_pixel_4=zoom=if(Below(x,-iv1),-zoom,-zoom)-.20*sin(bass);
 per_pixel_5=x=if(Below(y,iv1),-dx,-dy)*sin(bass);
 per_pixel_6=dx=if(below(y,.3),-dy,-dy)*sin(bass);
 per_pixel_7=dy=if(above(x,.2),dx,dy)*sin(treb);

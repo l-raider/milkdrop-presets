@@ -92,8 +92,8 @@ per_frame_28=wave_b=if(above(p1,p2),qwave_B,qxwave_b);
 per_frame_29=wave_g=if(Above(p1,p2),qwave_g,qxwave_g);
 per_frame_30=echo_orient=if(Above(Q1,q2),3,2);
 per_pixel_1=p1=above(q1,q2);
-per_pixel_2=effect=above(pow(rad-.03*cos(ang*3.14-rad),ang-.03*sin(ang-rad*3.14)),x&y-.03*Si
-per_pixel_3=n(x-3.14*ang-rad*ang*x+.1+.2+.3*Sin(q2))*sin(q1));
+per_pixel_2=effect=above(pow(rad-.03*cos(ang*3.14-rad),ang-.03*sin(ang-rad*3.14)),x&y-.03*Sin(x-3.14*ang-rad*ang*x+.1+.2+.3*Sin(q2))*sin(q1));
+per_pixel_3=
 per_pixel_4=prot=effect-1.1*sin(q1*.25)/2-1;
 per_pixel_5=pick1=if(Above(Q1,q2),rad,ang);
 per_pixel_6=pzoom=zoom+.05*sin(Rad*3.14-effect*sin(pick*3.14));

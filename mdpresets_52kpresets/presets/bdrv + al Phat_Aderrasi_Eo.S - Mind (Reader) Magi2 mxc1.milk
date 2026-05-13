@@ -312,7 +312,7 @@ per_pixel_6=rd=sqrt( sqr( (x-0.5-q4)*2) + sqr( (y-0.5+q5)*1.5 ) );
 per_pixel_7=zm=(1.1-(rd/4));
 per_pixel_8=sx=-zm*1.2;
 per_pixel_9=sy=-zm*1.1;
-per_pixel_10=rot=above(rd,0.7)*(rd-0.7)*sin(time*0.3)
+per_pixel_10=rot=above(rd,0.7)*(rd-0.7)*sin(time*0.3);
 per_pixel_11=zoom = if(below(rad,.4+q1),(-rad+.5)*.1,zoom);
 per_pixel_12=rot = rot + q1;
 per_pixel_13=rot=if(below(rot,-1.0), -1.0, rot);

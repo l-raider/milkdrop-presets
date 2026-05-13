@@ -82,8 +82,8 @@ per_frame_18=rand1=int(rand(10-q2));
 per_frame_19=wave_r=.1+.4*sin(time*.54-q1);
 per_frame_20=wave_b=.3+.2*Sin(time*.23-q2);
 per_frame_21=wave_g=rand1;
-per_pixel_1=effect=above(pow(rad-.03*cos(ang*3.14-rad),ang-.03*sin(ang-rad*3.14)),x&y-.03*Si
-per_pixel_2=n(x-3.14*ang-rad*ang*x+.1+.2+.3*Sin(q2))*sin(q1));
+per_pixel_1=effect=above(pow(rad-.03*cos(ang*3.14-rad),ang-.03*sin(ang-rad*3.14)),x&y-.03*Sin(x-3.14*ang-rad*ang*x+.1+.2+.3*Sin(q2))*sin(q1));
+per_pixel_2=
 per_pixel_3=rot=effect-1.1*sin(q1*.25)/2-1;
 per_pixel_4=pick=if(Above(Q1,q2),rad,ang);
 per_pixel_5=zoom=zoom+.05*sin(Rad*3.14-effect*sin(pick*3.14));

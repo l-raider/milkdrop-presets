@@ -108,8 +108,8 @@ per_frame_44=ob_r=q1+q3;
 per_frame_45=ob_g=mid-q3;
 per_frame_46=ob_b=treb-q1;
 per_pixel_1=
-per_pixel_2=ang2=sin(pow(x,y))-sin(above(x*ang+2-rad*x*y*rad*Ang*pow(x*amg-y,y*ang-x)*sin(ang),y*ang+2-rad*s
-per_pixel_3=in(rad)))*rad&x+y+rad;
+per_pixel_2=ang2=sin(pow(x,y))-sin(above(x*ang+2-rad*x*y*rad*Ang*pow(x*amg-y,y*ang-x)*sin(ang),y*ang+2-rad*sin(rad)))*rad&x+y+rad;
+per_pixel_3=
 per_pixel_4=cx=cx+.120*sin(above(q1,q3))-.120*sin(Above(Q5,q2));
 per_pixel_5=cy=cy-.120*Sin(above(q2,q1))+.120*sin(above(q4,q5));
 per_pixel_6=dx=dx-.025*sin(abs(q4));
