@@ -52,5 +52,5 @@ per_frame_6=dy = dy - .001;
 per_frame_7=rot = .01*sin(time*.05); 
 per_frame_8=decay = .3 
 per_pixel_1=ray = 3.1415926 * pow(rad,2); 
-per_pixel_2=zoom = if(above(rad,.8),.-100,tan(ray/rad))+(100*tan(ang*5+time*1+(sin(time*.5)))); 
+per_pixel_2=zoom = if(above(rad,.8),-100,tan(ray/rad))+(100*tan(ang*5+time*1+(sin(time*.5))));
 

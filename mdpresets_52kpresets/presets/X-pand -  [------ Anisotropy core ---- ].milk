@@ -125,7 +125,7 @@ per_frame_4=monitor=q1;
 per_pixel_1=inc=tan(1/(x-cos(y)*rad*2)+ang*x-1/rad)*0.1;
 per_pixel_2=dcx=tan(1/(y-sin(x)*rad*2)-ang*y+1/rad)*0.1;
 per_pixel_3=orient=sqrt(sin(time+x*ang)*2+2*cos(time-y*ang));
-per_pixel_4= \\ using modulation radius by angle in runtime mode; 
+per_pixel_4=
 per_pixel_5=rx=sqrt(sqr(rad+sin(orient)/2-0.5)+sqr(sqrt(inc+dec)-cos(time+ang*2)/2));
 per_pixel_6=zoom=0.985+0.02*sqr(sqr(tan(rx*2-2)))+if(above(rad,0.25),if(below(rad,0.3),rad*10+1,0),0)
 

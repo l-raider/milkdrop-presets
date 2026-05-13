@@ -447,7 +447,7 @@ per_pixel_49=dx = mult*sin(ang2*2-1.5);
 per_pixel_50=dy = mult*cos(ang2*2-1.5);
 per_pixel_51=//zoom = if(below(rad,.4),.1*(-rad +1),zoom);
 per_pixel_52=//rot = rot + if(equal(tan(ang*2),0),-rot,rad)*q1;
-per_pixel_53=zoom=zoom+.10*sin(rad+.+15.15);
+per_pixel_53=zoom=zoom+.10*sin(rad+15.15);
 per_pixel_54=mx= x-.5;
 per_pixel_55=my = y-.5;
 per_pixel_56=zoom= zoom - above(rad-0.18,0)*0.05*rad*.9;

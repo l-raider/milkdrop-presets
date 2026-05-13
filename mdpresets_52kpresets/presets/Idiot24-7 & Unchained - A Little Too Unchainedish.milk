@@ -100,10 +100,10 @@ per_frame_36=ib_g=ib_g+ib_g*cos(q5+q3*2.14);
 per_frame_37=warp=0;
 per_pixel_1=zoom=zoom+.10*sin(q4+time+ang+rad);
 per_pixel_2=zoom=zoom+1*sin(above(q1,q4))-.2*Sin(above(q5,q3))+.2*Rad*sin(Above(q5,q4));;
-per_pixel_3=rot=if(above(bnot(1*q4),bnot(1*q3*.24)),rot*sin(rad*sin(q4*.54)),-rot*sin(rad*cos(q4*.
-per_pixel_4=34)))*Sin(Bass*.43)*sin(time*.13)*sin(q4*.54);
-per_pixel_5=rot=rot+.20*sin(q5*.43)*sin(rad*2*sin(bass*.54))*rad*sin(ang*rad+rad-ang)-rad*sin
-per_pixel_6=(above(treb+bass-q3,treb+mid*q3))+.2*Sin(q4+Rad)*sin(q4*.43);
+per_pixel_3=rot=if(above(bnot(1*q4),bnot(1*q3*.24)),rot*sin(rad*sin(q4*.54)),-rot*sin(rad*cos(q4*.34)))*Sin(Bass*.43)*sin(time*.13)*sin(q4*.54);
+per_pixel_4=
+per_pixel_5=rot=rot+.20*sin(q5*.43)*sin(rad*2*sin(bass*.54))*rad*sin(ang*rad+rad-ang)-rad*sin((above(treb+bass-q3,treb+mid*q3))+.2*Sin(q4+Rad)*sin(q4*.43));
+per_pixel_6=
 per_pixel_7=sx=if(above(q4,q5+q3),sx*sin(q1),1*sin(q3));
 per_pixel_8=sy=if(above(q2,q3+q5),sy*sin(q3),1*sin(q4));
 per_pixel_9=dx=rot*sin(q4+q3)*Y*sin(above(q2,q4*.12))*x*sin(q3*.53)*sin(q5*.43);
