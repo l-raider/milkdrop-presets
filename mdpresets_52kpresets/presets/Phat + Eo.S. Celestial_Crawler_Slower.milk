@@ -492,7 +492,7 @@ shapecode_1_border_g=0.000000
 shapecode_1_border_b=0.000000
 shapecode_1_border_a=0.000000
 shape_1_per_frame1=ang=sin(time)*6.28;
-shape_1_per_frame2=a=sound(10,100)*0.002;
+shape_1_per_frame2=a=bass*0.002;
 shape_1_per_frame3=a2=.015;
 shapecode_2_enabled=1
 shapecode_2_sides=100

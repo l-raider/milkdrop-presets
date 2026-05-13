@@ -193,7 +193,7 @@ shape_1_per_frame3=
 shape_1_per_frame4=
 shape_1_per_frame5=ang = time *.5;
 shape_1_per_frame6=
-shape_1_per_frame7=sides = 0.1*sin*(time);
+shape_1_per_frame7=sides = 0.1*sin(time);
 shape_1_per_frame8=
 shape_1_per_frame9=
 shape_1_per_frame10=

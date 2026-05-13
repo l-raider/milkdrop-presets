@@ -299,7 +299,7 @@ shapecode_3_border_r=1.000000
 shapecode_3_border_g=1.000000
 shapecode_3_border_b=1.000000
 shapecode_3_border_a=0.000000
-shape_3_per_frame1=;
+shape_3_per_frame1=
 per_frame_init_1=flip=1
 per_frame_1=warp=0;
 per_frame_2=wave_r = wave_r + 0.45*(0.5*sin(time*0.701)+ 0.3*cos(time*0.438));

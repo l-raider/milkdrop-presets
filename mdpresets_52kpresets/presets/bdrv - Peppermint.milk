@@ -165,7 +165,7 @@ shapecode_0_border_g=1.000000
 shapecode_0_border_b=1.000000
 shapecode_0_border_a=0.000000
 shape_0_per_frame1=ang = time*0.01*0.4;;
-shape_0_per_frame2=x =1.5
+shape_0_per_frame2=x =1.5;
 shape_0_per_frame3=y = 0.5 + 0.3*sin(time*0.1*1.43) + 0.03*sin(time*0.7);
 shape_0_per_frame4=r =0.5 + 0.5*sin(q8*0.613 + 1);
 shape_0_per_frame5=g = 0.5 + 0.5*sin(q8*0.763 + 2);

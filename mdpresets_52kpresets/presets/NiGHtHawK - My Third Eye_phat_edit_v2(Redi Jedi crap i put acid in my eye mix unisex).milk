@@ -253,7 +253,7 @@ shapecode_0_border_a=0.000000
 shape_0_per_frame1=x=q7;
 shape_0_per_frame2=y=1-q8;
 shape_0_per_frame3=tex_ang=cos((q5-q3))*6.28;
-shape_0_per_frame4=tex_zoom=sin((q4-q6)*q1*.01)
+shape_0_per_frame4=tex_zoom=sin((q4-q6)*q1*.01);
 shape_0_per_frame5=
 shape_0_per_frame6=
 shape_0_per_frame7=// This is the version you should use...
