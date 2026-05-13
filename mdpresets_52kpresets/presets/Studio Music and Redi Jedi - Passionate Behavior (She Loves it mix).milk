@@ -501,7 +501,7 @@ shapecode_2_border_r=0.150001
 shapecode_2_border_g=0.400001
 shapecode_2_border_b=0.480000
 shapecode_2_border_a=1.000000
-shape_2_init1=\\ Produced by Studio Music
+shape_2_init1=
 shape_2_per_frame1=ang = time*2.4;
 shape_2_per_frame2=x = 0.5 + 0.22*cos(time*3.3) + 0.14*cos(time*1.2);
 shape_2_per_frame3=y = 0.5 + 0.26*sin(time*3.1) + 0.13*sin(time*1.7);

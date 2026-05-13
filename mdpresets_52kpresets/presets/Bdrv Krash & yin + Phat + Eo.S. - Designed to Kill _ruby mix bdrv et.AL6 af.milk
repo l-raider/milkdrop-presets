@@ -194,7 +194,7 @@ wave_3_per_frame23=
 wave_3_per_frame24=// circle coordinates (t1,t2,t3)=(centerX,centerY,radius)
 wave_3_per_frame25=t1=-xcoef*.5;
 wave_3_per_frame26=t2=-ycoef*.5;
-wave_3_per_frame27=t3=sqrt(.25*((2*x-1)coef*(sin(rad*12.2))coef+ycoef*(2*y-1)coef-4*coef));
+wave_3_per_frame27=t3=sqrt(.25*(xcoef*xcoef+ycoef*ycoef-4*coef));
 wave_3_per_frame28=
 wave_3_per_frame29=// the angles of the electrons with respect to the circle's center
 wave_3_per_frame30=// (add 2pi to avoid negative values)

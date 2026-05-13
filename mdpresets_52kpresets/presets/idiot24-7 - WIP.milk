@@ -75,7 +75,5 @@ per_frame_14=wave_g = green;
 per_frame_15=wave_b = green;
 per_frame_16=rot=rot*sin(time);
 per_pixel_1=dx = if(above(x,0.5),sin(0.5-x)/15, log10(1/x)/45);
-per_pixel_2=xrot = 
-if(above(rad,0.4),cos(rad*2*x)/25+sin(pow(ang,5))/25,cos(1-rad)/25+2*sin(-rad)/25);
-per_pixel_3=
-zoom = zoom + 0.1*sin(time);
+per_pixel_2=xrot = if(above(rad,0.4),cos(rad*2*x)/25+sin(pow(ang,5))/25,cos(1-rad)/25+2*sin(-rad)/25);
+per_pixel_3=zoom = zoom + 0.1*sin(time);

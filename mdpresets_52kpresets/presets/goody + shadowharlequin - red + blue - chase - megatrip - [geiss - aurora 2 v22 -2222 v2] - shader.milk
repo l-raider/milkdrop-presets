@@ -164,7 +164,7 @@ shapecode_0_border_g=1.000
 shapecode_0_border_b=1.000
 shapecode_0_border_a=0.100
 shape_0_per_frame1=x = x*(sin(treb_att)*1.5)/2;
-shape_0_per_frame2=y = 1.5*(y*((sin(mid_att)*2)/2)/2;
+shape_0_per_frame2=y = 1.5*(y*((sin(mid_att)*2)/2)/2);
 shape_0_per_frame3=//ib_a = ib_a*(sin(treb_att));
 shape_0_per_frame4=ob_a = ob_a*(sin(mid_att));
 shapecode_1_enabled=0

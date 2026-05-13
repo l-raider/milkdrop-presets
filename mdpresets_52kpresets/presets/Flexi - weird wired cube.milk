@@ -487,7 +487,7 @@ per_frame_23=q4 = n2*0.075;
 per_frame_24=//t5 = 0;
 per_frame_25=k = k*0.99 + sqr(mid_att*2);
 per_frame_26=q5 = k*0.00;
-per_pixel_1=/*
+per_pixel_1=
 per_pixel_2=pi = asin(1);
 per_pixel_3=
 per_pixel_4=v = -1;

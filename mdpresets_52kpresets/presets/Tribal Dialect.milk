@@ -62,8 +62,7 @@ per_frame_5=wave_g = wave_g + if(above(bass_att,1.4),0,if(above(treb_att,1.4),1,
 per_frame_6=wave_b = wave_b + if(above(treb_att,1.4),0,.49*sin(time)); 
 per_frame_7=bass_flux=if(equal(abs(bass_flux),1),bass_flux,1)*if(above(abs(timing),.97),-1,if(above(bass_att,1.3),-1,1));
 
-per_frame_8=treb_flux=if(equal(abs(treb_flux),1),treb_flux,1)*if(above(treb_att,
-1.3),-1,1); 
+per_frame_8=treb_flux=if(equal(abs(treb_flux),1),treb_flux,1)*if(above(treb_att,1.3),-1,1); 
 per_frame_9=timing=if(above(abs(timing),.97),timing*.9,timing)+if(above(mid_att,1.3),.09,.03)*bass_flux; 
 per_frame_10=q1=timing; 
 per_frame_11=q2=-timing*bass_flux; 

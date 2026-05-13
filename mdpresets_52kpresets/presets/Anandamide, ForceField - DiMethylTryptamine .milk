@@ -529,18 +529,18 @@ shapecode_1_border_r=0.400
 shapecode_1_border_g=0.000
 shapecode_1_border_b=0.000
 shapecode_1_border_a=0.140
-shape_1_per_frame1=/*2010 Anandamide Logistics 
-shape_1_per_frame2=Anandamide is Phat and Eo.S.
-shape_1_per_frame3=Concept by Phat
-shape_1_per_frame4=Graffiti font created in Context Free by ForceField
-shape_1_per_frame5=Spraypaint can concept by Phat
-shape_1_per_frame6=Spraypaint can 3d modeling created in 3d Studio Max by Eo.S.
-shape_1_per_frame7=Graffiti created by Phat with character and graffiti illustrations from Phat Eo.S. and ForceField
-shape_1_per_frame8=Graffiti created in Structure Synth by Phat
-shape_1_per_frame9=Milkdrop code created by Eo.S.
+shape_1_per_frame1=
+shape_1_per_frame2=
+shape_1_per_frame3=
+shape_1_per_frame4=
+shape_1_per_frame5=
+shape_1_per_frame6=
+shape_1_per_frame7=
+shape_1_per_frame8=
+shape_1_per_frame9=
 shape_1_per_frame10=
-shape_1_per_frame11=Special thanks to Phong who masked out the electromagnetic spectrum used in the graffiti 
-shape_1_per_frame12=If your going to remix this please do it right.*/
+shape_1_per_frame11=
+shape_1_per_frame12=
 shape_1_per_frame13=
 shape_1_per_frame14=r = 1; g = 0; b = 0;
 shape_1_per_frame15=r2 =1; g2= 0; b2= 0;
@@ -659,18 +659,18 @@ shapecode_3_border_r=1.000
 shapecode_3_border_g=0.000
 shapecode_3_border_b=0.000
 shapecode_3_border_a=0.420
-shape_3_per_frame1=/*2010 Anandamide Logistics 
-shape_3_per_frame2=Anandamide is Phat and Eo.S.
-shape_3_per_frame3=Concept by Phat
-shape_3_per_frame4=Graffiti font created in Context Free by ForceField
-shape_3_per_frame5=Spraypaint can concept by Phat
-shape_3_per_frame6=Spraypaint can 3d modeling created in 3d Studio Max by Eo.S.
-shape_3_per_frame7=Graffiti created by Phat with character and graffiti illustrations from Phat Eo.S. and ForceField
-shape_3_per_frame8=Graffiti created in Structure Synth by Phat
-shape_3_per_frame9=Milkdrop code created by Eo.S.
+shape_3_per_frame1=
+shape_3_per_frame2=
+shape_3_per_frame3=
+shape_3_per_frame4=
+shape_3_per_frame5=
+shape_3_per_frame6=
+shape_3_per_frame7=
+shape_3_per_frame8=
+shape_3_per_frame9=
 shape_3_per_frame10=
-shape_3_per_frame11=Special thanks to Phong who masked out the electromagnetic spectrum used in the graffiti 
-shape_3_per_frame12=If your going to remix this please do it right.*/
+shape_3_per_frame11=
+shape_3_per_frame12=
 shape_3_per_frame13=
 shape_3_per_frame14=ang=sin( time * 0.2 ) * 5.0;
 shape_3_per_frame15=tex_zoom=.1;//((treb+mid)*0.1);
@@ -678,18 +678,18 @@ shape_3_per_frame16=
 shape_3_per_frame17=g = 0;
 shape_3_per_frame18=g2 = 0;
 shape_3_per_frame19=border_g = 0;
-per_frame_init_1=/*2010 Anandamide Logistics 
-per_frame_init_2=Anandamide is Phat and Eo.S.
-per_frame_init_3=Concept by Phat
-per_frame_init_4=Graffiti font created in Context Free by ForceField
-per_frame_init_5=Spraypaint can concept by Phat
-per_frame_init_6=Spraypaint can 3d modeling created in 3d Studio Max by Eo.S.
-per_frame_init_7=Graffiti created by Phat with character and graffiti illustrations from Phat Eo.S. and ForceField
-per_frame_init_8=Graffiti created in Structure Synth by Phat
-per_frame_init_9=Milkdrop code created by Eo.S.
+per_frame_init_1=
+per_frame_init_2=
+per_frame_init_3=
+per_frame_init_4=
+per_frame_init_5=
+per_frame_init_6=
+per_frame_init_7=
+per_frame_init_8=
+per_frame_init_9=
 per_frame_init_10=
-per_frame_init_11=Special thanks to Phong who masked out the electromagnetic spectrum used in the graffiti 
-per_frame_init_12=If your going to remix this please do it right.*/
+per_frame_init_11=
+per_frame_init_12=
 per_frame_init_13=
 per_frame_init_14=mv_x=64;mv_y=48;
 per_frame_init_15=nut=0;
@@ -703,18 +703,18 @@ per_frame_init_22=avgVol = 1.0;
 per_frame_init_23=avgMidTreb = 1.0;
 per_frame_init_24=bassAvg = 1.0;
 per_frame_init_25=bassAvg3 = 1.0;
-per_frame_1=/*2010 Anandamide Logistics 
-per_frame_2=Anandamide is Phat and Eo.S.
-per_frame_3=Concept by Phat
-per_frame_4=Graffiti font created in Context Free by ForceField
-per_frame_5=Spraypaint can concept by Phat
-per_frame_6=Spraypaint can 3d modeling created in 3d Studio Max by Eo.S.
-per_frame_7=Graffiti created by Phat with character and graffiti illustrations from Phat Eo.S. and ForceField
-per_frame_8=Graffiti created in Structure Synth by Phat
-per_frame_9=Milkdrop code created by Eo.S.
+per_frame_1=
+per_frame_2=
+per_frame_3=
+per_frame_4=
+per_frame_5=
+per_frame_6=
+per_frame_7=
+per_frame_8=
+per_frame_9=
 per_frame_10=
-per_frame_11=Special thanks to Phong who masked out the electromagnetic spectrum used in the graffiti 
-per_frame_12=If your going to remix this please do it right.*/
+per_frame_11=
+per_frame_12=
 per_frame_13=
 per_frame_14=decay=0.975;
 per_frame_15=
@@ -771,7 +771,7 @@ per_frame_65=monitor = beamCurve;
 per_frame_66=zAngS = sin( zAng ); zAngC = cos( zAng );
 per_frame_67=
 per_frame_68=//inverse view matrix
-per_frame_69=q1 = 1.0/*cos(time+0.5)+((treb+mid)*0.2)*/; q2 = 0.0; q3 = 0.0; q4 = 0.0;
+per_frame_69=q1 = 1.0; q2 = 0.0; q3 = 0.0; q4 = 0.0;
 per_frame_70=q5 = 0.0; q6 = 1.0; q7 = 0.0; q8 = 0.0;
 per_frame_71=q9 = 0.0; q10= 0.0; q11= 1.0; q12= -100.0;
 per_frame_72=q13= 0.0; q14= 0.0; q15= 0.0; q16= 1.0;
@@ -902,36 +902,36 @@ per_frame_196=q18 = bassAmt;
 per_frame_197=
 per_frame_198=
 per_frame_199=monitor = bassAmt;//pow( (avgMidTreb-bassAvg)/avgMidTreb, 4.0 );
-per_pixel_1=/*2010 Anandamide Logistics 
-per_pixel_2=Anandamide is Phat and Eo.S.
-per_pixel_3=Concept by Phat
-per_pixel_4=Graffiti font created in Context Free by ForceField
-per_pixel_5=Spraypaint can concept by Phat
-per_pixel_6=Spraypaint can 3d modeling created in 3d Studio Max by Eo.S.
-per_pixel_7=Graffiti created by Phat with character and graffiti illustrations from Phat Eo.S. and ForceField
-per_pixel_8=Graffiti created in Structure Synth by Phat
-per_pixel_9=Milkdrop code created by Eo.S.
+per_pixel_1=
+per_pixel_2=
+per_pixel_3=
+per_pixel_4=
+per_pixel_5=
+per_pixel_6=
+per_pixel_7=
+per_pixel_8=
+per_pixel_9=
 per_pixel_10=
-per_pixel_11=Special thanks to Phong who masked out the electromagnetic spectrum used in the graffiti 
-per_pixel_12=If your going to remix this please do it right.*/
+per_pixel_11=
+per_pixel_12=
 per_pixel_13=zm=1.00;
 per_pixel_14=
 per_pixel_15=sx=zm;
 per_pixel_16=sy=zm;
 per_pixel_17=dx = 0;
 per_pixel_18=dy = 0;
-warp_1=`/*2010 Anandamide Logistics 
-warp_2=`Anandamide is Phat and Eo.S.
-warp_3=`Concept by Phat
-warp_4=`Graffiti font created in Context Free by ForceField
-warp_5=`Spraypaint can concept by Phat
-warp_6=`Spraypaint can 3d modeling created in 3d Studio Max by Eo.S.
-warp_7=`Graffiti created by Phat with character and graffiti illustrations from Phat Eo.S. and ForceField
-warp_8=`Graffiti created in Structure Synth by Phat
-warp_9=`Milkdrop code created by Eo.S.
+warp_1=`
+warp_2=`
+warp_3=`
+warp_4=`
+warp_5=`
+warp_6=`
+warp_7=`
+warp_8=`
+warp_9=`
 warp_10=`
-warp_11=`Special thanks to Phong who masked out the electromagnetic spectrum used in the graffiti 
-warp_12=`If your going to remix this please do it right.*/
+warp_11=`
+warp_12=`
 warp_13=`
 warp_14=`static const float4x4 MatViewI = float4x4( q1, q2, q3, q4,  q5, q6, q7, q8,  q9, q10, q11, q12,  q13, q14, q15, q16 );
 warp_15=`static const float3 ViewPos = float3( q17, q18, q19 );
@@ -1073,18 +1073,18 @@ warp_150=`ret.g = max( ret.g, sqrt(graff.a)*0.97 );
 warp_151=`
 warp_152=`//ret = bot.a;
 warp_153=`}
-comp_1=`/*2010 Anandamide Logistics 
-comp_2=`Anandamide is Phat and Eo.S.
-comp_3=`Concept by Phat
-comp_4=`Graffiti font created in Context Free by ForceField
-comp_5=`Spraypaint can concept by Phat
-comp_6=`Spraypaint can 3d modeling created in 3d Studio Max by Eo.S.
-comp_7=`Graffiti created by Phat with character and graffiti illustrations from Phat Eo.S. and ForceField
-comp_8=`Graffiti created in Structure Synth by Phat
-comp_9=`Milkdrop code created by Eo.S.
+comp_1=`
+comp_2=`
+comp_3=`
+comp_4=`
+comp_5=`
+comp_6=`
+comp_7=`
+comp_8=`
+comp_9=`
 comp_10=`
-comp_11=`Special thanks to Phong who masked out the electromagnetic spectrum used in the graffiti 
-comp_12=`If your going to remix this please do it right.*/
+comp_11=`
+comp_12=`
 comp_13=`
 comp_14=`sampler sampler_graffBotAnim01;
 comp_15=`sampler sampler_graffBotGraff00;
@@ -1236,7 +1236,7 @@ comp_160=`}
 comp_161=`graff.a *= graffMask;
 comp_162=`graff = lerp( float4( 0.5,0.5,0.5,0.0 ), graff, graffSwipe.x * (1.0-q23) );
 comp_163=`
-comp_164=`float4 botCoords = uvS.xyxy /* aspect.xyxy*/ * float4( 0.6, 0.6, CanStart.xy ) - float4( 0.35, 0.08, CanStart.zw );
+comp_164=`float4 botCoords = uvS.xyxy * float4( 0.6, 0.6, CanStart.xy ) - float4( 0.35, 0.08, CanStart.zw );
 comp_165=`
 comp_166=`//foo = float4( frac(botCoords.xyx) + float3(0.0,0.0,botCoords.y > 1.0), 1.0 );
 comp_167=`//foo = float4( botCoords.xyx, 1.0 );
@@ -1284,14 +1284,14 @@ comp_208=`ret = lerp( ret, bot, bot.a );
 comp_209=`
 comp_210=`ret += weCanHazLasers;
 comp_211=`
-comp_212=`/*
-comp_213=`float2 uvFlare = ( uv - 0.5 ) * aspect;
-comp_214=`uvFlare = atan( (uvFlare.x) / (uvFlare.y) ) * 6.0;
-comp_215=`uvFlare = abs( frac(uvFlare) * 2.0 - 1.0 );
-comp_216=`uvFlare = (uv-0.5)*uvFlare+0.5;
-comp_217=`float3 flare = tex2D( sampler_pw_main, uvFlare );
-comp_218=`ret = flare; 
-comp_219=`*/
+comp_212=`
+comp_213=`
+comp_214=`
+comp_215=`
+comp_216=`
+comp_217=`
+comp_218=`
+comp_219=`
 comp_220=`//ret = frac(topCoords.xz * float2(1.0,16.0)).xyx;
 comp_221=`//ret = topScan / 4.0;
 comp_222=`//ret = GetPixel(uv);
