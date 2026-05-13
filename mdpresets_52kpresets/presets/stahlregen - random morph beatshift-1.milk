@@ -217,4 +217,49 @@ shapecode_3_border_r=1.000
 shapecode_3_border_g=1.000
 shapecode_3_border_b=1.000
 shapecode_3_border_a=0.100
-per_frame_init_1=r1 = rand(2
+per_frame_init_1=r1 = int(rand(2))-1;
+per_frame_init_2=r2 = int(rand(2))-1;
+per_frame_init_3=r3 = int(rand(2))-1;
+per_frame_init_4=r4 = 1;
+per_frame_1=warp = 0;
+per_frame_2=
+per_frame_3=wave_r = .3+.3*sin(time);
+per_frame_4=wave_g = .3+.3*sin(.5*time);
+per_frame_5=wave_b = .3*.3*sin(1.5*time);
+per_frame_6=
+per_frame_7=count = count+1;
+per_frame_8=bc = bc+bass;
+per_frame_9=tc = tc+treb;
+per_frame_10=mc = mc+mid;
+per_frame_11=bb = .5*bd+.5*bass_att;
+per_frame_12=bt = .5*bt+.5*treb_att;
+per_frame_13=mt = .5*mt+.5*mid_att;
+per_frame_14=bimp = if(above(3*bass,bass+treb+mid),1,0);
+per_frame_15=timp = if(above(3*treb,bass+treb+mid),1,0);
+per_frame_16=mimp = if(above(3*mid,bass+treb+mid),1,0);
+per_frame_17=is_beat = if(above(bb*.7,bc/count),1*bimp,if(above(bt*.7,tc/count),1*timp,if(above(mt*.7,mc/count),1*mimp,0))); 
+per_frame_18=is_beat = if(above(reha,0),0,is_beat);
+per_frame_19=reha = if(is_beat,fps*.5,if(below(reha,1),0,reha-1));
+per_frame_20=
+per_frame_21=r1 = if(is_beat,int(rand(2))-1,r1);
+per_frame_22=r2 = if(is_beat,int(rand(2))-1,r2);
+per_frame_23=r3 = if(is_beat,int(rand(2))-1,r3);
+per_frame_24=r4 = if(is_beat,if(below(int(rand(4)),2),r4*(-1),r4),r4);
+per_frame_25=
+per_frame_26=rot = rot*r4;
+per_frame_27=
+per_frame_28=q1 = r1;
+per_frame_29=q2 = r2;
+per_frame_30=q3 = r3;
+per_frame_31=q4 = r4;
+per_pixel_1=cross = q1*(1.5*above(x,.45)*below(x,.55)+1.5*above(y,.45)*below(y,.55));
+per_pixel_2=rect = q2*(above(x,.3)*below(x,.7)*below(y,.7)*above(y,.3)); 
+per_pixel_3=ring = q3*(above(rad,.35)*below(rad,.65));
+per_pixel_4=
+per_pixel_5=box = -cross-rect+ring;
+per_pixel_6=
+per_pixel_7=rot = rot-.05*ring*q4;
+per_pixel_8=
+per_pixel_9=//zoom = 1.05*(1-box)+.0*box;
+per_pixel_10=sx = 1+.025*box;
+per_pixel_11=sy = 1+.025*box;
