@@ -97,10 +97,10 @@ wave_0_per_point6=mx = (mx-(equal(md,1)*.0002 * tan(treb/bass)));
 wave_0_per_point7=my = (my+(equal(md,2)*.00032*treb * sin(bass)));
 wave_0_per_point8=my = (my-(equal(md,3)*.00032*cos(treb)));
 wave_0_per_point9=
-wave_0_per_point10=mx=if(above(mx,.9),.5,mx(mx * .98));
-wave_0_per_point11=mx=if(below(mx,.1),.5,mx (x * y ));
-wave_0_per_point12=my=if(below(my,.9),.5, my *(my));
-wave_0_per_point13=my = if(above(x*.3)),.2, my);
+wave_0_per_point10=mx=if(above(mx,.9),.5,mx);
+wave_0_per_point11=mx=if(below(mx,.1),.5,mx);
+wave_0_per_point12=my=if(above(my,.9),.5,my);
+wave_0_per_point13=my=if(below(my,.1),.5,my);
 wave_0_per_point14=x = (mx) * .01;
 wave_0_per_point15=y = (my)*.01;
 wave_0_per_point16=a = bass*.01;

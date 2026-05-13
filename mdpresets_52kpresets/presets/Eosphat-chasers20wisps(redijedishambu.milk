@@ -158,7 +158,7 @@ wave_0_per_point81=
 wave_0_per_point82=a=(1-sample);
 wave_0_per_point83=
 wave_0_per_point84=
-wave_0_per_point85=r1=bass;g1=treb.6;b1=0.5;
+wave_0_per_point85=r1=bass;g1=treb*.6;b1=0.5;
 wave_0_per_point86=r2=0;g2=1;b2=0;
 wave_0_per_point87=
 wave_0_per_point88=r=r1*sample + r2*(1-sample);

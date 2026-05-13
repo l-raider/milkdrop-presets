@@ -79,8 +79,8 @@ wavecode_0_r=1.000000
 wavecode_0_g=1.000000
 wavecode_0_b=1.000000
 wavecode_0_a=1.000000
-wave_0_per_point1=x = .5 + (bass*.12)//*sin(sample*2*(time*10));
-wave_0_per_point2=y = .5 + (bass*.12)//*cos(sample*2*(time*10));
+wave_0_per_point1=x = .5 + (bass*.12)*sin(sample*2*(time*10));
+wave_0_per_point2=y = .5 + (bass*.12)*cos(sample*2*(time*10));
 wave_0_per_point3=r = 1 + .5*sin(sample*2+(time*10));
 wave_0_per_point4=g = 1 + .5*sin(sample*2+(time*50));
 wave_0_per_point5=b = 1 + .5*sin(sample*2+(time*20));
