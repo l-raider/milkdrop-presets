@@ -352,4 +352,4 @@ per_pixel_55=//dy = dy + (0.0115*sin(tan(x*q4)*1.76*sin(0.352*q4*cos(max(0.075*b
 per_pixel_56=
 per_pixel_57=
 per_pixel_58=//dx = dx + (0.0115*cos(sin(y*q4)*1.54*sin(0.379*q4*sin(max(0.075*treb_att,0.015*q4)))))
-per_pixel_59=*cos(time);
+per_pixel_59=
