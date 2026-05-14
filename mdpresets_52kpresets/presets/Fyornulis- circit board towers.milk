@@ -136,8 +136,8 @@ shapecode_0_border_r=1.000000
 shapecode_0_border_g=1.000000
 shapecode_0_border_b=1.000000
 shapecode_0_border_a=0.100000
-shape_0_per_frame1=x=rand(10)*0.05+0.25;
-shape_0_per_frame2=y=rand(10)*0.05+0.25;
+shape_0_per_frame1=x=int(rand(10))*0.05+0.25;
+shape_0_per_frame2=y=int(rand(10))*0.05+0.25;
 shape_0_per_frame3=r=rand(10)*0.1;
 shape_0_per_frame4=g=rand(10)*0.1;
 shape_0_per_frame5=b=rand(10)*0.1;
@@ -169,8 +169,8 @@ shapecode_1_border_r=1.000000
 shapecode_1_border_g=1.000000
 shapecode_1_border_b=1.000000
 shapecode_1_border_a=0.100000
-shape_1_per_frame1=x=rand(10)*0.05+0.25;
-shape_1_per_frame2=y=rand(10)*0.05+0.25;
+shape_1_per_frame1=x=int(rand(10))*0.05+0.25;
+shape_1_per_frame2=y=int(rand(10))*0.05+0.25;
 shape_1_per_frame3=r=1;
 shape_1_per_frame4=g=1;
 shape_1_per_frame5=b=1;
@@ -200,9 +200,9 @@ shapecode_2_border_r=1.000000
 shapecode_2_border_g=1.000000
 shapecode_2_border_b=1.000000
 shapecode_2_border_a=0.100000
-shape_2_per_frame1=edge=rand(4);
-shape_2_per_frame2=x=equal(edge,0)*rand(5)*0.25+equal(edge,1)*1+equal(edge,2)*rand(5)*0.25+equal(edge,3)*0;
-shape_2_per_frame3=y=equal(edge,1)*rand(5)*0.25+equal(edge,2)*1+equal(edge,3)*rand(5)*0.25+equal(edge,0)*0;
+shape_2_per_frame1=edge=int(rand(4));
+shape_2_per_frame2=x=equal(edge,0)*int(rand(5))*0.25+equal(edge,1)*1+equal(edge,2)*int(rand(5))*0.25+equal(edge,3)*0;
+shape_2_per_frame3=y=equal(edge,1)*int(rand(5))*0.25+equal(edge,2)*1+equal(edge,3)*int(rand(5))*0.25+equal(edge,0)*0;
 shape_2_per_frame4=r=rand(10)*0.1;
 shape_2_per_frame5=g=rand(10)*0.1;
 shape_2_per_frame6=b=rand(10)*0.1;
@@ -234,9 +234,9 @@ shapecode_3_border_r=1.000000
 shapecode_3_border_g=1.000000
 shapecode_3_border_b=1.000000
 shapecode_3_border_a=0.100000
-shape_3_per_frame1=edge=rand(4);
-shape_3_per_frame2=x=equal(edge,0)*rand(6)*0.2+equal(edge,1)*1+equal(edge,2)*rand(6)*0.2+equal(edge,3)*0;
-shape_3_per_frame3=y=equal(edge,1)*rand(6)*0.2+equal(edge,2)*1+equal(edge,3)*rand(6)*0.2+equal(edge,0)*0;
+shape_3_per_frame1=edge=int(rand(4));
+shape_3_per_frame2=x=equal(edge,0)*int(rand(6))*0.2+equal(edge,1)*1+equal(edge,2)*int(rand(6))*0.2+equal(edge,3)*0;
+shape_3_per_frame3=y=equal(edge,1)*int(rand(6))*0.2+equal(edge,2)*1+equal(edge,3)*int(rand(6))*0.2+equal(edge,0)*0;
 shape_3_per_frame4=r=1;
 shape_3_per_frame5=g=1;
 shape_3_per_frame6=b=1;

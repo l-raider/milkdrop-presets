@@ -136,9 +136,9 @@ shapecode_0_border_r=1.000000
 shapecode_0_border_g=1.000000
 shapecode_0_border_b=1.000000
 shapecode_0_border_a=0.100000
-shape_0_per_frame1=z=rand(10)*0.1;
-shape_0_per_frame2=x=(rand(10)*0.1)*z;
-shape_0_per_frame3=y=(rand(10)*0.1)*z;
+shape_0_per_frame1=z=int(rand(10))*0.1;
+shape_0_per_frame2=x=(int(rand(10))*0.1)*z;
+shape_0_per_frame3=y=(int(rand(10))*0.1)*z;
 shape_0_per_frame4=rad=0.15*z;
 shape_0_per_frame5=a=z;
 shape_0_per_frame6=a2=a;
@@ -173,9 +173,9 @@ shapecode_1_border_r=1.000000
 shapecode_1_border_g=1.000000
 shapecode_1_border_b=1.000000
 shapecode_1_border_a=0.100000
-shape_1_per_frame1=z=rand(10)*0.1;
-shape_1_per_frame2=x=(rand(10)*0.1)*z;
-shape_1_per_frame3=y=(rand(10)*0.1)*z;
+shape_1_per_frame1=z=int(rand(10))*0.1;
+shape_1_per_frame2=x=(int(rand(10))*0.1)*z;
+shape_1_per_frame3=y=(int(rand(10))*0.1)*z;
 shape_1_per_frame4=rad=0.15*z;
 shape_1_per_frame5=a=z;
 shape_1_per_frame6=a2=a;

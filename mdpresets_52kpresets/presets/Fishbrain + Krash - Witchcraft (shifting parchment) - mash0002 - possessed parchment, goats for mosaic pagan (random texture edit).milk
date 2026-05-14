@@ -9,7 +9,7 @@ fDecay=1.000
 fVideoEchoZoom=0.997
 fVideoEchoAlpha=0.500
 nVideoEchoOrientation=1
-nWaveMode=7
+nWaveMode=8
 bAdditiveWaves=1
 bWaveDots=0
 bWaveThick=0
@@ -22,7 +22,7 @@ bBrighten=1
 bDarken=0
 bSolarize=1
 bInvert=0
-fWaveAlpha=0.001
+fWaveAlpha=0.000
 fWaveScale=1.286
 fWaveSmoothing=0.630
 fWaveParam=0.000
@@ -356,13 +356,27 @@ per_frame_38=rotate = if(change,if(equal(abs(orient-1.5),1.5),(int(rand(50))-25)
 per_frame_39=dx = xshift;
 per_frame_40=dy = yshift;
 per_frame_41=rot = rotate;
-warp_1=`shader_body
-warp_2=`{
-warp_3=`    // sample previous frame
-warp_4=`    ret = tex2D( sampler_fc_main, uv ).xyz;
-warp_5=`    float3 ret2 = tex2D( sampler_fc_main, uv ).xyz;
-warp_6=`    // darken (decay) over time
-warp_7=`    ret += ret - GetBlur2(uv);
-warp_8=`    ret = lerp(ret2,ret,.07);
-warp_9=`    ret = (ret - .005)*0.995; //or try: ret -= 0.004;
-warp_10=`}
+warp_1=`#define sampler_pic sampler_rand00
+warp_2=`sampler2D sampler_pic;
+warp_3=`
+warp_4=`shader_body
+warp_5=`{
+warp_6=`    ret = tex2D( sampler_main, uv ).xyz;
+warp_7=`
+warp_8=`    // ERROR DIFFUSION DITHER - looks great
+warp_9=`    float2 dither_uv = uv_orig*texsize.xy*texsize_noise_lq.zw + rand_frame.xy;
+warp_10=`    ret += (tex2D(sampler_noise_lq, dither_uv).xyz-0.5)/256.0*1;
+warp_11=`
+warp_12=`    // mix in img...
+warp_13=`    float3 pic = tex2D(sampler_pic, uv_orig).xyz;
+warp_14=`    float lum = lum(pic);
+warp_15=`    float use_it = abs(lum - frac(time*0.2));
+warp_16=`    use_it = saturate(1 - use_it*33);
+warp_17=`    ret = lerp(ret, pic, use_it.xxx);
+warp_18=`
+warp_19=`    // darken over time
+warp_20=`    //ret -= 0.004;
+warp_21=`    //ret *= 0.99;
+warp_22=`    ret *= 0.97 + 0.03*saturate( length(uv - uv_orig)*200 );  // center only
+warp_23=`}
+warp_24=`

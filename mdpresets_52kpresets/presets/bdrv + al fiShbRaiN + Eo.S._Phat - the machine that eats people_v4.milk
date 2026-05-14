@@ -79,7 +79,7 @@ wavecode_0_r=1.000000
 wavecode_0_g=1.000000
 wavecode_0_b=1.000000
 wavecode_0_a=1.000000
-wave_0_per_point1=tri_point=rand(3);
+wave_0_per_point1=tri_point=int(rand(3));
 wave_0_per_point2=
 wave_0_per_point3=txp1=0;
 wave_0_per_point4=txp2=1;
@@ -121,7 +121,7 @@ wavecode_1_r=1.000000
 wavecode_1_g=1.000000
 wavecode_1_b=1.000000
 wavecode_1_a=1.000000
-wave_1_per_point1=tri_point=rand(3);
+wave_1_per_point1=tri_point=int(rand(3));
 wave_1_per_point2=
 wave_1_per_point3=txp1=0;
 wave_1_per_point4=txp2=1;
@@ -163,7 +163,7 @@ wavecode_2_r=1.000000
 wavecode_2_g=1.000000
 wavecode_2_b=1.000000
 wavecode_2_a=1.000000
-wave_2_per_point1=tri_point=rand(3);
+wave_2_per_point1=tri_point=int(rand(3));
 wave_2_per_point2=
 wave_2_per_point3=txp1=0;
 wave_2_per_point4=txp2=1;
@@ -205,7 +205,7 @@ wavecode_3_r=1.000000
 wavecode_3_g=1.000000
 wavecode_3_b=1.000000
 wavecode_3_a=1.000000
-wave_3_per_point1=tri_point=rand(3);
+wave_3_per_point1=tri_point=int(rand(3));
 wave_3_per_point2=
 wave_3_per_point3=txp1=0;
 wave_3_per_point4=txp2=1;

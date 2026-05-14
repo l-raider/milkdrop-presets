@@ -136,8 +136,8 @@ shapecode_0_border_r=1.000000
 shapecode_0_border_g=1.000000
 shapecode_0_border_b=1.000000
 shapecode_0_border_a=0.100000
-shape_0_per_frame1=x=rand(10)*0.1;
-shape_0_per_frame2=y=rand(10)*0.1;
+shape_0_per_frame1=x=int(rand(10))*0.1;
+shape_0_per_frame2=y=int(rand(10))*0.1;
 shape_0_per_frame3=r=rand(10)*0.1;
 shape_0_per_frame4=g=rand(10)*0.1;
 shape_0_per_frame5=b=rand(10)*0.1;
@@ -164,8 +164,8 @@ shapecode_1_border_r=1.000000
 shapecode_1_border_g=1.000000
 shapecode_1_border_b=1.000000
 shapecode_1_border_a=0.100000
-shape_1_per_frame1=x=rand(10)*0.1;
-shape_1_per_frame2=y=rand(10)*0.1;
+shape_1_per_frame1=x=int(rand(10))*0.1;
+shape_1_per_frame2=y=int(rand(10))*0.1;
 shapecode_2_enabled=0
 shapecode_2_sides=4
 shapecode_2_additive=0
