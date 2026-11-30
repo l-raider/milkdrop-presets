@@ -288,7 +288,7 @@ per_frame_163=monitor = q12;
 warp_1=`shader_body
 warp_2=`{
 warp_3=`// MilkDrop3: Jaenam - MilkDrop2077 - Stormy Torus
-warp_4=`// This shader will work only with md3 :)
+warp_4=`// This shader works only with MD3 :)
 warp_5=`
 warp_6=`// Stormy Torus by Jaenam:
 warp_7=`// https://www.shadertoy.com/view/tcccRl
@@ -302,7 +302,7 @@ warp_14=`}
 comp_1=`shader_body
 comp_2=`{
 comp_3=`// MilkDrop3: Jaenam - MilkDrop2077 - Stormy Torus
-comp_4=`// This shader will work only with md3 :)
+comp_4=`// This shader works only with MD3 :)
 comp_5=`
 comp_6=`ret = tex2D(sampler_main, uv).xyz;
 comp_7=`}

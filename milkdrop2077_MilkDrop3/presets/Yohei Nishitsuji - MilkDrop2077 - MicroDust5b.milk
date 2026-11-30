@@ -133,7 +133,7 @@ per_frame_38=q1=t10;
 warp_1=`shader_body
 warp_2=`{
 warp_3=`// MilkDrop3: Yohei Nishitsuji - MilkDrop2077 - MicroDust5b
-warp_4=`// This shader will work only with md3 :)
+warp_4=`// This shader works only with MD3 :)
 warp_5=`
 warp_6=`// Shader from Yohei Nishitsuji
 warp_7=`// https://x.com/YoheiNishitsuji

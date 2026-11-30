@@ -243,7 +243,7 @@ per_frame_165=q21=bt;
 warp_1=`shader_body
 warp_2=`{
 warp_3=`// MilkDrop3: XorDev - MilkDrop2077 - A Drop of Milk3
-warp_4=`// This shader will work only with md3 :)
+warp_4=`// This shader works only with MD3 :)
 warp_5=`
 warp_6=`// Support XorDev's amazing work:
 warp_7=`// https://milkdrop3.com/xor

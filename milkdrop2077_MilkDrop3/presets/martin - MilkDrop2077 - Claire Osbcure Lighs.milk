@@ -100,7 +100,7 @@ warp_12=`}
 comp_1=`shader_body
 comp_2=`{
 comp_3=`// MilkDrop3: martin - MilkDrop2077 - Claire Osbcure Lighs
-comp_4=`// This shader will work only with md3 :)
+comp_4=`// This shader works only with MD3 :)
 comp_5=`
 comp_6=`ret = tex2D(sampler_main, uv).xyz;
 comp_7=`}

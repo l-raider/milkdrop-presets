@@ -197,7 +197,7 @@ per_pixel_5=dy=q15*sin(y*40);
 warp_1=`shader_body
 warp_2=`{
 warp_3=`// MilkDrop3: XorDev - MilkDrop2077 - martin - Corridor2 Fractal Walls
-warp_4=`// This shader will work only with md3 :)
+warp_4=`// This shader works only with MD3 :)
 warp_5=`
 warp_6=`// Support XorDev's amazing work
 warp_7=`// and unlock the full source code for this preset:
@@ -213,7 +213,7 @@ warp_16=`}
 comp_1=`shader_body
 comp_2=`{
 comp_3=`// MilkDrop3: XorDev - MilkDrop2077 - martin - Corridor2 Fractal Walls 
-comp_4=`// This shader will work only with md3 :)
+comp_4=`// This shader works only with MD3 :)
 comp_5=`
 comp_6=`ret = tex2D(sampler_main, uv).xyz;
 comp_7=`}

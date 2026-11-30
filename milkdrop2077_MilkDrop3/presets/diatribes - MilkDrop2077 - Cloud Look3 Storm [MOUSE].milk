@@ -263,7 +263,7 @@ per_frame_138=monitor = q12;
 warp_1=`shader_body
 warp_2=`{
 warp_3=`// MilkDrop3: diatribes - MilkDrop2077 - Cloud Look3 Storm [MOUSE]
-warp_4=`// This shader will work only with md3 :)
+warp_4=`// This shader works only with MD3 :)
 warp_5=`
 warp_6=`// Support diatribes's amazing work
 warp_7=`// and unlock the full source code for this preset:
@@ -278,7 +278,7 @@ warp_15=`}
 comp_1=`shader_body
 comp_2=`{
 comp_3=`// MilkDrop3: diatribes - MilkDrop2077 - Cloud Look3 Storm [MOUSE]
-comp_4=`// This shader will work only with md3 :)
+comp_4=`// This shader works only with MD3 :)
 comp_5=`
 comp_6=`ret = tex2D(sampler_main, uv).xyz;
 comp_7=`}

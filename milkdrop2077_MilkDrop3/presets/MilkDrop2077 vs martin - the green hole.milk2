@@ -602,7 +602,7 @@ comp_6=`static const float3 t = float3(q20,q23,q26), s = float3(q22,q25,q28);
 comp_7=`static const float3 ts = cross(t,s);
 comp_8=`static const float2 hor = texsize.zw*float2(2,0), ver = texsize.zw*float2(0,2);
 comp_9=`static const float3 centre = float3(q7,q8,q9);
-comp_10=`static const float abo=sat(40*q27), gk = max(1,10/max(0.001,abs(q9))), tstars = time*0.01;
+comp_10=`static const float abo=sat(40*q27), gk = max(1,10/q9), tstars = time*0.01;
 comp_11=`
 comp_12=`float3 col (float c) {return pow (c,1+1.5*roam_sin);}
 comp_13=`
@@ -614,7 +614,7 @@ comp_18=`float3 tile (float2 uvi)
 comp_19=`  {return tex2D(sampler_pw_noise_lq,uvi);} 
 comp_20=`
 comp_21=`float3 project () {float z; 
-comp_22=`  z = .08/max(0.001,abs(mul(ts,screen))); //z = min(1.,max(-1,z));
+comp_22=`  z = .08/mul(ts,screen); //z = min(1.,max(-1,z));
 comp_23=`  return float3((mul(float2x3(t,s),cross(ts,cross(centre,screen)))*z),-z);}
 comp_24=`
 comp_25=`shader_body {
@@ -635,7 +635,7 @@ comp_39=`
 comp_40=`stars = 0; smask = 0;
 comp_41=`uv4 = uv2*.1 +tstars*float2(1,0.02) + 0.01*gnd;
 comp_42=`smask = tex2D (sampler_pw_noise_lq,uv4)>.8;
-comp_43=`stars = 1/max(0.001,length(abs(frac(uv4*256+ rip*0.1)-.5)))*smask;
+comp_43=`stars = 1/length(abs(frac(uv4*256+ rip*0.1)-.5))*smask;
 comp_44=`
 comp_45=`uv4 = uv2*.1 +tstars*float2(0.02,1) + 0.01*gnd;
 comp_46=`//uv4 = uv4.yx;
@@ -661,9 +661,9 @@ comp_65=`ret += smoke.x*q19;
 comp_66=`
 comp_67=`//orb
 comp_68=`uv1 = ((uv0-0.5)-float2(q15,-q16))*aspect.xy+dz*0.2;
-comp_69=`ret += 0.00015/pow(max(0.001,length(uv1)),2)*treb;
+comp_69=`ret += 0.00015/pow(length(uv1),2)*treb;
 comp_70=`uv1 = ((uv0-0.5)-float2(q5,-q6))*aspect.xy+rip*.02;
-comp_71=`ret += 0.0007/pow(max(0.001,length(uv1+dref)),2)*abo*treb*gnd*gmask;
+comp_71=`ret += 0.0007/pow(length(uv1+dref),2)*abo*treb*gnd*gmask;
 comp_72=`
 comp_73=`
 comp_74=`//Glas
@@ -673,9 +673,9 @@ comp_77=`
 comp_78=`//back light
 comp_79=`float bl = 0;
 comp_80=`uv1 = ((uv0-0.5)-rs*0-float2(q1,-q2))*aspect.xy+dz*4;
-comp_81=`bl += .07/max(0.001,length(uv1))*sat(1-gm0);;
+comp_81=`bl += .07/length(uv1)*sat(1-gm0);;
 comp_82=`uv1 = ((uv0-0.5)-rs*0-float2(q10,-q12))*aspect.xy+gnd*0.1+dz*2+rip*.0;
-comp_83=`bl += pow(.07/max(0.001,length(uv1)),2)*gmask;
+comp_83=`bl += pow(.07/length(uv1),2)*gmask;
 comp_84=`
 comp_85=`ret += q31*bl*(1+mid_att/2)*sat(1-smoke.x*32*rand_preset.x)*roam_cos;
 comp_86=`
@@ -778,7 +778,7 @@ wavecode_0_b=0.980
 wavecode_0_a=1.000
 wave_0_per_point1=x=rand(100)*0.01;
 wave_0_per_point2=y=rand(100)*0.01;
-wave_0_per_point3=r=1;g=0.9;b=1.0;
+wave_0_per_point3=r=1;g=0.9;b=1.0
 wavecode_1_enabled=1
 wavecode_1_samples=42
 wavecode_1_sep=0
@@ -795,7 +795,7 @@ wavecode_1_a=1.000
 wave_1_per_frame1=wave_x=1;
 wave_1_per_point1=x=rand(1000)*0.001;
 wave_1_per_point2=y=rand(1000)*0.001;
-wave_1_per_point3=r=0.9;g=1;b=1;
+wave_1_per_point3=r=0.9;g=1;b=1
 shapecode_0_enabled=1
 shapecode_0_sides=5
 shapecode_0_additive=0
@@ -830,7 +830,7 @@ shape_0_per_frame7=
 shape_0_per_frame8=x=rand(100)*0.01*0.5 + 0.25;
 shape_0_per_frame9=y=rand(100)*0.01*0.5 + 0.25;
 shape_0_per_frame10=rad=rand(100)*0.01*0.4+0.1;
-shape_0_per_frame11=ang=rad;
+shape_0_per_frame11=ang=rad
 per_frame_1=chng=sin(time*.5);
 per_frame_2=cthr=0.9999;
 per_frame_3=mq21=if(above(chng,cthr),rand(3),mq21);

@@ -129,7 +129,7 @@ per_frame_35=zoom=1.01;
 warp_1=`shader_body
 warp_2=`{
 warp_3=`// MilkDrop3: MilkDrop2077.Classic.Wave.089b
-warp_4=`// This shader will work only with md3 :)
+warp_4=`// This shader works only with MD3 :)
 warp_5=`
 warp_6=`// sample previous frame
 warp_7=`ret = tex2D(sampler_main, uv).xyz;
@@ -140,7 +140,7 @@ warp_11=`}
 comp_1=`shader_body
 comp_2=`{
 comp_3=`// MilkDrop3: MilkDrop2077.Classic.Wave.089b
-comp_4=`// This shader will work only with md3 :)
+comp_4=`// This shader works only with MD3 :)
 comp_5=`
 comp_6=`ret = tex2D(sampler_main, uv).xyz;
 comp_7=`}

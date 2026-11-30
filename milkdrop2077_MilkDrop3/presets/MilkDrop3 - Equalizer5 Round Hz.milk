@@ -93,7 +93,7 @@ per_pixel_2=rot = rot * (1-rad);
 warp_1=`shader_body
 warp_2=`{
 warp_3=`// MilkDrop3: MilkDrop3 - Equalizer5 Round Hz
-warp_4=`// This shader will work only with md3 :)
+warp_4=`// This shader works only with MD3 :)
 warp_5=`
 warp_6=`// If you love this shader,
 warp_7=`// consider upgrading to MilkDrop 3PRO:

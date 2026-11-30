@@ -1081,13 +1081,13 @@ per_frame_99=dx7 = 0.52 + 0*0.3*sin(0.4*time);
 per_frame_100=dy7 = 0.26 + 0*0.2*cos(0.2*time);
 per_frame_101=rot7 = 0.1*sin(0.019*q5);
 per_frame_102=
-per_frame_103=
+per_frame_103=/*
 per_frame_104=//******** position 8 parameters ********
-per_frame_105=//zoom8 = 1.3 + 0*5*sin(0.5*time);
-per_frame_106=//dx8 = 0.513 + 0.5*sin(0.5*time);
-per_frame_107=//dy8 = 0.759 + 0*0.0005*cos(0.5*time);
-per_frame_108=//rot8 = 4.75;
-per_frame_109=
+per_frame_105=zoom8 = 1.3 + 0*5*sin(0.5*time);
+per_frame_106=dx8 = 0.513 + 0.5*sin(0.5*time);
+per_frame_107=dy8 = 0.759 + 0*0.0005*cos(0.5*time);
+per_frame_108=rot8 = 4.75;
+per_frame_109=*/
 per_frame_110=
 per_frame_111=//******** change position ********
 per_frame_112=change1 = if(frame%100 == 0, 1, 0);
@@ -1143,13 +1143,13 @@ per_frame_161=dx = if(n==7, dx7, dx);
 per_frame_162=dy = if(n==7, dy7, dy);
 per_frame_163=rot = if(n==7, rot7, rot);
 per_frame_164=
-per_frame_165=
+per_frame_165=/*
 per_frame_166=//******** position 8 ******** - mandelbrot
-per_frame_167=//zoom = if(n==8, zoom8, zoom);
-per_frame_168=//dx = if(n==8, dx8, dx);
-per_frame_169=//dy = if(n==8, dy8, dy);
-per_frame_170=//rot = if(n==8, rot8, rot);
-per_frame_171=
+per_frame_167=zoom = if(n==8, zoom8, zoom);
+per_frame_168=dx = if(n==8, dx8, dx);
+per_frame_169=dy = if(n==8, dy8, dy);
+per_frame_170=rot = if(n==8, rot8, rot);
+per_frame_171=*/
 per_frame_172=
 per_frame_173=//zoom =0.3;
 per_frame_174=//rot = 0;
